@@ -27,12 +27,13 @@
 
 body {
     font-family: "Segoe UI", Roboto, Arial;
-    color: var(--text);
-    min-height: 100vh;
-    padding: 22px;
-    overflow-x: hidden;
 
-    background: radial-gradient(circle at top, #111827, var(--bg1), var(--bg2));
+    /* 🔥 MEJORA 1: fondo más dinámico */
+    background: linear-gradient(135deg, #0f172a, #1e293b, #0b1220);
+    background-attachment: fixed;
+
+    color: #e5e7eb;
+    padding: 20px;
 }
 
 /* =========================
@@ -158,28 +159,38 @@ input:focus {
 }
 
 /* =========================
-   BOTÓN GOD MODE
+   BOTÓN GOD MODE (MEJORADO)
 ========================= */
 button {
     padding: 12px 18px;
-    border-radius: 14px;
+    border-radius: 18px;
+
     border: none;
     cursor: pointer;
 
     font-weight: 700;
     color: white;
 
-    background: linear-gradient(135deg, var(--primary), var(--primary2));
+    /* 🔥 MEJORA 2: botones más modernos */
+    background: linear-gradient(135deg, #7c3aed, #3b82f6, #06b6d4);
+    background-size: 200% 200%;
+
+    transition: all 0.3s ease;
 
     position: relative;
     overflow: hidden;
-
-    transition: 0.25s ease;
 }
 
 button:hover {
-    transform: translateY(-2px) scale(1.05);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transform: translateY(-3px) scale(1.06);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+
+    /* efecto movimiento */
+    background-position: right center;
+}
+
+button:active {
+    transform: scale(0.96);
 }
 
 /* ripple visual */
