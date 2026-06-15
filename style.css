@@ -25,15 +25,22 @@
     --shadow: 0 30px 80px rgba(0,0,0,0.6);
 }
 
+/* =========================
+   BODY (OPCIÓN C MEJORADA)
+========================= */
 body {
     font-family: "Segoe UI", Roboto, Arial;
 
-    /* 🔥 MEJORA 1: fondo más dinámico */
-    background: linear-gradient(135deg, #0f172a, #1e293b, #0b1220);
+    /* 🌌 Fondo PRO con profundidad */
+    background: radial-gradient(circle at top left, #1e293b 0%, transparent 40%),
+                radial-gradient(circle at bottom right, #0f172a 0%, transparent 45%),
+                linear-gradient(135deg, #070A12, #0B1220, #111827);
+
     background-attachment: fixed;
 
     color: #e5e7eb;
     padding: 20px;
+    min-height: 100vh;
 }
 
 /* =========================
@@ -171,7 +178,6 @@ button {
     font-weight: 700;
     color: white;
 
-    /* 🔥 MEJORA 2: botones más modernos */
     background: linear-gradient(135deg, #7c3aed, #3b82f6, #06b6d4);
     background-size: 200% 200%;
 
@@ -184,8 +190,6 @@ button {
 button:hover {
     transform: translateY(-3px) scale(1.06);
     box-shadow: 0 15px 40px rgba(0,0,0,0.5);
-
-    /* efecto movimiento */
     background-position: right center;
 }
 
@@ -243,7 +247,6 @@ button:hover::after {
     background: rgba(255,255,255,0.06);
 }
 
-/* texto */
 .tarea-info {
     display: flex;
     flex-direction: column;
@@ -258,7 +261,6 @@ button:hover::after {
     color: var(--muted);
 }
 
-/* completado estilo pro */
 .completada strong {
     text-decoration: line-through;
     color: #22c55e;
@@ -273,7 +275,6 @@ button:hover::after {
     gap: 10px;
 }
 
-/* delete ultra clean */
 .btn-eliminar {
     background: linear-gradient(135deg, #ef4444, #991b1b);
 }
@@ -283,7 +284,7 @@ button:hover::after {
 }
 
 /* =========================
-   EMPTY STATE GOD MODE
+   EMPTY STATE
 ========================= */
 .vacio {
     text-align: center;
@@ -294,7 +295,7 @@ button:hover::after {
 }
 
 /* =========================
-   RESPONSIVE APP REAL
+   RESPONSIVE
 ========================= */
 @media (max-width: 600px) {
     header h1 {
